@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net46</TargetFramework>
+    <LangVersion>7.3</LangVersion>
+    <AssemblyName>DSPVegetationScale.Tests</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="PatchVerifier.cs" />
+    <Compile Remove="GeometryProgram.cs" />
+    <Compile Include="..\VegetationDistribution.cs" Link="VegetationDistribution.cs" />
+  </ItemGroup>
+</Project>

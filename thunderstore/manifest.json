@@ -1,0 +1,9 @@
+{
+  "name": "GiantPlants",
+  "version_number": "1.5.2",
+  "website_url": "https://github.com/lixuancryo/GiantPlants",
+  "description": "Per-planet vegetation size distributions, rare giant plants, relaxed colliders, and built-in preservation. 星球植被体积分布、稀有巨型植被、宽松碰撞与内置保护。",
+  "dependencies": [
+    "xiaoye97-BepInEx-5.4.17"
+  ]
+}
