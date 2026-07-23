@@ -16,6 +16,40 @@ Mod 同时提供适合放大植被的碰撞处理、建筑清除判定和植被�
 - 内置 Vegetation Protection 的植被保护与建筑重叠判定功能，无需另外安装；二者互斥，不能同时启用。
 - 支持新生成星球和已有存档中的植被。
 
+## 展示图 / Showcase
+
+### Rigil Kentaurus IV：森林与工厂 / Forest and factory
+
+![Rigil Kentaurus IV forest and factory](https://raw.githubusercontent.com/lixuancryo/GiantPlants/main/showcase/01-rigil-kentaurus-wide.jpg)
+
+### Rigil Kentaurus IV：巨木景观 / Giant forest
+
+![Rigil Kentaurus IV giant forest](https://raw.githubusercontent.com/lixuancryo/GiantPlants/main/showcase/02-rigil-kentaurus.jpg)
+
+### Delta Reticuli I：滨水植被 / Coastal vegetation
+
+![Delta Reticuli I coastal vegetation](https://raw.githubusercontent.com/lixuancryo/GiantPlants/main/showcase/03-delta-reticuli.jpg)
+
+### γ Ursae Minoris V：异星花林 / Alien blossom forest
+
+![Gamma Ursae Minoris V alien blossom forest](https://raw.githubusercontent.com/lixuancryo/GiantPlants/main/showcase/04-gamma-ursae-minoris.jpg)
+
+### 光之终结 I：巨木深处 / End of Light I giant forest interior
+
+![End of Light I giant forest interior](https://raw.githubusercontent.com/lixuancryo/GiantPlants/main/showcase/05-end-of-light.jpg)
+
+### Ksora I：熔岩地貌 / Volcanic landscape
+
+![Ksora I volcanic landscape](https://raw.githubusercontent.com/lixuancryo/GiantPlants/main/showcase/06-ksora-i.jpg)
+
+### Ksora V：岩石荒原 / Rocky wilderness
+
+![Ksora V rocky wilderness](https://raw.githubusercontent.com/lixuancryo/GiantPlants/main/showcase/07-ksora-v.jpg)
+
+### 残破庇护所 α I：异星花园 / Broken Shelter Alpha I alien garden
+
+![Broken Shelter Alpha I alien garden](https://raw.githubusercontent.com/lixuancryo/GiantPlants/main/showcase/08-broken-shelter-alpha.jpg)
+
 ## 默认分布
 
 | 模式 | 默认波峰 | 分布特点 |

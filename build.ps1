@@ -70,6 +70,7 @@ Copy-Item -LiteralPath $manifestPath -Destination $packageDir
 Copy-Item -LiteralPath $iconPath -Destination $packageDir
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot "README.md") -Destination $packageDir
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot "CHANGELOG.md") -Destination $packageDir
+Copy-Item -LiteralPath (Join-Path $PSScriptRoot "showcase") -Destination $packageDir -Recurse
 
 Compress-Archive -Path (Join-Path $packageDir "*") -DestinationPath $zipPath -CompressionLevel Optimal
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.3
+
+- Added eight optimized 1920x1080 in-game screenshots to the project and README showcase gallery.
+- Included the showcase gallery in the r2modman/Thunderstore package.
+
 ## 1.5.2
 
 - Renamed the public Mod and package to `Giant Plants`.

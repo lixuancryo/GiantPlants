@@ -15,7 +15,7 @@ namespace DSPVegetationScale
     {
         public const string PluginGuid = "Zincon.DSPVegetationScale";
         public const string PluginName = "Giant Plants";
-        public const string PluginVersion = "1.5.2";
+        public const string PluginVersion = "1.5.3";
 
         private Harmony generationHarmony;
         private Harmony migrationHarmony;
